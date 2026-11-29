@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f4f4;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.site-header {
+  align-items: center;
+  background: #ed1d24;
+  color: #ffffff;
+  display: flex;
+  gap: 20px;
+  padding: 12px 20px;
+}
+
+.logo-button,
+.site-header nav button,
+.text-button {
+  background: none;
+  border: 0;
+  color: inherit;
+}
+
+.logo-button img {
+  display: block;
+  max-height: 44px;
+  max-width: 120px;
+}
+
+.site-header nav {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+}
+
+.account-nav {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.main-content {
+  margin: 0 auto;
+  max-width: 1200px;
+  min-height: 650px;
+  padding: 40px 20px;
+}
+
+.page-heading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.eyebrow {
+  color: #ed1d24;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.search-form {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.search-form label {
+  font-weight: bold;
+}
+
+input {
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.button {
+  border: 0;
+  border-radius: 4px;
+  font-weight: bold;
+  padding: 10px 16px;
+}
+
+.button-dark {
+  background: #171717;
+  color: #ffffff;
+}
+
+.button-red {
+  background: #ed1d24;
+  color: #ffffff;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.content-card {
+  background: #ffffff;
+  border-radius: 6px;
+  flex: 1 1 220px;
+  max-width: 280px;
+  overflow: hidden;
+}
+
+.card-image,
+.image-placeholder {
+  aspect-ratio: 3 / 4;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.image-placeholder {
+  align-items: center;
+  background: #dddddd;
+  color: #ed1d24;
+  display: flex;
+  font-size: 24px;
+  font-weight: bold;
+  justify-content: center;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  color: #555555;
+}
+
+.favorite-button,
+.back-button {
+  background: none;
+  border: 0;
+  color: #c5161d;
+  font-weight: bold;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.pagination {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.detail-heading {
+  align-items: flex-start;
+  display: flex;
+  gap: 30px;
+  margin: 20px 0 40px;
+}
+
+.detail-heading .card-image,
+.detail-heading .image-placeholder {
+  max-width: 280px;
+}
+
+.section-title {
+  font-size: 26px;
+  margin: 30px 0 16px;
+}
+
+.auth-panel {
+  background: #ffffff;
+  border-radius: 8px;
+  margin: 30px auto;
+  max-width: 440px;
+  padding: 30px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  gap: 6px;
+}
+
+.auth-switch {
+  margin-top: 20px;
+}
+
+.auth-switch .text-button {
+  color: #c5161d;
+  font-weight: bold;
+  padding: 0;
+}
+
+.message {
+  margin: 20px 0;
+}
+
+.error-message {
+  color: #b00020;
+}
